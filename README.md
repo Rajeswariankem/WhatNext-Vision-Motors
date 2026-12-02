@@ -202,5 +202,4 @@ The Dealer Assignment Flow successfully retrieved the matching dealer and popula
 - **Development Focus:** Salesforce Administration, Automation, and Apex Development
 
 ## Author
-
-Developed as a Salesforce CRM project to demonstrate practical knowledge of Salesforce objects, relationships, automation, and Apex programming.
+**Rajeswari Ankem**
